@@ -1,0 +1,3387 @@
+{
+  "hat_giong": 2026,
+  "so_the_he": 250,
+  "fitness": 64.0,
+  "vi_pham": {
+    "cung": {
+      "thieu_thua_tiet_mon": 0,
+      "lop_trung_o": 0,
+      "gv_trung_tiet": 0,
+      "gv_sai_mon": 0,
+      "cap_lop_mon_nhieu_gv": 0,
+      "o_ngoai_khung_tiet": 0,
+      "chao_co_sai": 0,
+      "sinh_hoat_sai": 0,
+      "tin_hoc_vuot_phong": 0,
+      "the_duc_vuot_san": 0,
+      "tai_hieu_truong_pho_hieu_truong": 0,
+      "gv_khong_day": 0
+    },
+    "mem": {
+      "tiet_doi_hut": 52,
+      "mon_lap_trong_ngay": 12
+    }
+  },
+  "tkb": [
+    {
+      "lop": "1A",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "1A",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "1A",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "1A",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1A",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "SINH_HOAT",
+      "gv": "GV04",
+      "khong_gian": "P_1A"
+    },
+    {
+      "lop": "1B",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "1B",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "1B",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "1B",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1B",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "SINH_HOAT",
+      "gv": "GV05",
+      "khong_gian": "P_1B"
+    },
+    {
+      "lop": "1C",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "1C",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "1C",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "1C",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "1C",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "SINH_HOAT",
+      "gv": "GV06",
+      "khong_gian": "P_1C"
+    },
+    {
+      "lop": "2A",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "2A",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "2A",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "2A",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2A",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "SINH_HOAT",
+      "gv": "GV07",
+      "khong_gian": "P_2A"
+    },
+    {
+      "lop": "2B",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "2B",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "2B",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "2B",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2B",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "SINH_HOAT",
+      "gv": "GV08",
+      "khong_gian": "P_2B"
+    },
+    {
+      "lop": "2C",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "2C",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "2C",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "2C",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "2C",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "SINH_HOAT",
+      "gv": "GV09",
+      "khong_gian": "P_2C"
+    },
+    {
+      "lop": "3A",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "3A",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3A",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "3A",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3A",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3A",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "3A",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3A",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "SINH_HOAT",
+      "gv": "GV10",
+      "khong_gian": "P_3A"
+    },
+    {
+      "lop": "3B",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "3B",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3B",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3B",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "3B",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3B",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "3B",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3B",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "SINH_HOAT",
+      "gv": "GV11",
+      "khong_gian": "P_3B"
+    },
+    {
+      "lop": "3C",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "3C",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "3C",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "3C",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3C",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3C",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "3C",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV01",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "3C",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "SINH_HOAT",
+      "gv": "GV12",
+      "khong_gian": "P_3C"
+    },
+    {
+      "lop": "4A",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "4A",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "4A",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "4A",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "4A",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "4A",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4A",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "SINH_HOAT",
+      "gv": "GV13",
+      "khong_gian": "P_4A"
+    },
+    {
+      "lop": "4B",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "4B",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "4B",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "4B",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "4B",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "4B",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4B",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "SINH_HOAT",
+      "gv": "GV14",
+      "khong_gian": "P_4B"
+    },
+    {
+      "lop": "4C",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "4C",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "4C",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "4C",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "4C",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "4C",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "4C",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "SINH_HOAT",
+      "gv": "GV15",
+      "khong_gian": "P_4C"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 7,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 2,
+      "tiet": 8,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 7,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 3,
+      "tiet": 8,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 7,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 4,
+      "tiet": 8,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TA",
+      "gv": "GV10",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 7,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 5,
+      "tiet": 8,
+      "mon": "TV",
+      "gv": "GV08",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV18",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 7,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5A",
+      "thu": 6,
+      "tiet": 8,
+      "mon": "SINH_HOAT",
+      "gv": "GV16",
+      "khong_gian": "P_5A"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 7,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 2,
+      "tiet": 8,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 7,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 3,
+      "tiet": 8,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "AN",
+      "gv": "GV17",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "MT",
+      "gv": "GV14",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 7,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 4,
+      "tiet": 8,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 7,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 5,
+      "tiet": 8,
+      "mon": "TOAN",
+      "gv": "GV05",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV04",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 7,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5B",
+      "thu": 6,
+      "tiet": 8,
+      "mon": "SINH_HOAT",
+      "gv": "GV17",
+      "khong_gian": "P_5B"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 1,
+      "mon": "CHAO_CO",
+      "gv": "",
+      "khong_gian": "SAN_TRUONG"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 2,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 4,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 5,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 6,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 7,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 2,
+      "tiet": 8,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 1,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 2,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 5,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 6,
+      "mon": "DD",
+      "gv": "GV06",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 7,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 3,
+      "tiet": 8,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 1,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 2,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 3,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 4,
+      "mon": "TA",
+      "gv": "GV15",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 5,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 6,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 7,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 4,
+      "tiet": 8,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 1,
+      "mon": "KHXH",
+      "gv": "GV13",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 2,
+      "mon": "TD",
+      "gv": "GV11",
+      "khong_gian": "SAN_TD"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 3,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 4,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 5,
+      "mon": "TIN",
+      "gv": "GV03",
+      "khong_gian": "P_TIN"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 6,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 7,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 5,
+      "tiet": 8,
+      "mon": "TOAN",
+      "gv": "GV07",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 1,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 2,
+      "mon": "KHTN",
+      "gv": "GV16",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 3,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 4,
+      "mon": "MT",
+      "gv": "GV02",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 5,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 6,
+      "mon": "AN",
+      "gv": "GV09",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 7,
+      "mon": "TV",
+      "gv": "GV12",
+      "khong_gian": "P_5C"
+    },
+    {
+      "lop": "5C",
+      "thu": 6,
+      "tiet": 8,
+      "mon": "SINH_HOAT",
+      "gv": "GV18",
+      "khong_gian": "P_5C"
+    }
+  ]
+}
